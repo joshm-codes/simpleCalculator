@@ -12,21 +12,33 @@ button{
 }
 p{
   color: tomato;
+  font-size: 20px;
 }
 input{
   display: block;
+  margin: 0 auto;
   margin-top: 20px;
-  margin-bottom: 20px;
+  margin-bottom: 30px;
+  transition: box-shadow 0.3s ease;
+}
+input:hover{
+  box-shadow: 1px 2px 2px 2px red;
 }
 button{
   border: 1px solid gray;
   background: whitesmoke;
   color: black;
-  margin-right: 5px;
+  margin-right: 10px;
+  box-shadow: 1px 2px 2px red;
+  transition: transform 0.3s ease;
+}
+button:hover{
+  transform: scale(1.05);
 }
 button:nth-last-child(2),
 button:nth-last-child(1){
   background: tomato;
   color: white;
+  box-shadow: 1px 2px 2px whitesmoke;
 }
 

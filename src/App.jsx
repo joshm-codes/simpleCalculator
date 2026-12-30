@@ -4,7 +4,7 @@ import {
 } from "react";
 import './App.css'
 
-function App() {
+/*function App() {
   const inputRef = useRef(null);
   const [result, setResult] = useState(0);
 
@@ -36,29 +36,56 @@ function App() {
   function resetResult(e){
     e.preventDefault();
     setResult(0);
-  };
+  };*/
 
+  function App(){
+    const inputRef = useRef(null);
+    const [result, setResult] = useState(0);
+
+    function plus(e){
+      e.preventDefault();
+      setResult((previousResult) => previousResult + Number(inputRef.current.value));
+    };
+
+    function minus(e){
+      e.preventDefault();
+      setResult((previousResult) => previousResult - Number(inputRef.current.value));
+    };
+
+    function times(e){
+      e.preventDefault();
+      setResult((previousResult) => previousResult * Number(inputRef.current.value));
+    };
+
+    function divide(e){
+      e.preventDefault();
+      setResult((previousResult) => previousResult / Number(inputRef.current.value));
+    };
+
+    function resetInput(e){
+      e.preventDefault();
+      inputRef.current.value = "";
+    };
+
+    function resetResult(e){
+      e.preventDefault();
+      setResult(0);
+    };
   return(
-    <div className="App">
-      <div>
-        <h1>Simple Calculator</h1>
-      </div>
-      <form>
-        <p>
-          This is the result: {result}
-        </p>
-        <input
-          ref={inputRef}
-          type="number"
-          placeholder="Type a number"
-        />
-        <button onClick = {plus}>Add</button>
-        <button onClick = {minus}>Minus</button>
-        <button onClick = {times}>Times</button>
-        <button onClick = {divide}>Divide</button>
-        <button onClick = {resetInput}>Reset Input</button>
-        <button onClick = {resetResult}>Reset Result</button>
-      </form>
+    <div className="app">
+      <h1>Simple Calculator</h1>
+      <p>This is the Result: {result}</p>
+      <input
+        ref={inputRef}
+        type="number"
+        placeholder="Type a Number"
+      />
+      <button onClick={plus}>Add</button>
+      <button onClick={minus}>Subtract</button>
+      <button onClick={times}>Multiply</button>
+      <button onClick={divide}>Divide</button>
+      <button onClick={resetInput}>Reset Input</button>
+      <button onClick={resetResult}>Reset result</button>
     </div>
   )
 }
