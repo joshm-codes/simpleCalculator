@@ -1,5 +1,5 @@
 * {
-  font-family: sans-serif;
+  font-family: 'Times New Roman', Times, serif;
 }
 h1{
   text-decoration: underline;
@@ -13,6 +13,11 @@ button{
 p{
   color: tomato;
   font-size: 20px;
+}
+.result{
+  color:red;
+  font-weight: bold;
+  font-size: 24px;
 }
 input{
   display: block;
@@ -46,5 +51,8 @@ button:nth-last-child(1){
 button:nth-last-child(2):hover,
 button:nth-last-child(1):hover{
   color: black;
+}
+input::placeholder{
+  color: tomato;
 }
 

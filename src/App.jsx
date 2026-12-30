@@ -80,7 +80,7 @@ import './App.css'
         <h1>Simple Calculator</h1>
       </div>
       <form>
-        <p>This is your result: {result}</p>
+        <p>This is your result: <span className="result">{result}</span></p>
         <input
           pattern="[0-9]"
           ref={inputRef}
